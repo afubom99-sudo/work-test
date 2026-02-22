@@ -1,1 +1,1 @@
-my secondary school was zion prince
+my name secondary school was zion prince
